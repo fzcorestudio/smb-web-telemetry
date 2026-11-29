@@ -4510,5 +4510,61 @@
     "status": "ELIMINATED_DEAD_SITE",
     "reason": "Timeout/Load Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://pestcontrol",
     "eliminated_at": "2026-11-29T07:57:17.604485+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559325-2",
+    "business_name": "Phinney Industrial Roofing and Sheet Metal",
+    "website": "https://phinneyindustrial.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-11-29T16:51:08.574023+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559418-12",
+    "business_name": "Miller Metal LLC",
+    "website": "https://millermetalsales.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-11-29T16:51:53.744537+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559430-13",
+    "business_name": "Cornerstone Building Solutions Inc.",
+    "website": "https://cbsadvantage.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://cbsadvantag",
+    "eliminated_at": "2026-11-29T16:51:54.267739+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559491-1",
+    "business_name": "Neyra Paving",
+    "website": "https://neyrapaving.com",
+    "status": "ELIMINATED_ESTABLISHED",
+    "reason": "Modern tech stack, clean responsive layout, 2025+ copyright, and sticky mobile conversion bar.",
+    "eliminated_at": "2026-11-29T16:52:29.682268+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559704-3",
+    "business_name": "Capri Glass Inc",
+    "website": "http://www.capriglass.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-11-29T16:55:18.079163+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559829-1",
+    "business_name": "Mayer Construction Inc Portland",
+    "website": "http://mayerconstructioninc.com/portland",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Evaluation Crash: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "eliminated_at": "2026-11-29T16:56:22.384592+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793560032-30",
+    "business_name": "Look Construction",
+    "website": "https://www.lookconstructionllc.com",
+    "status": "ELIMINATED_ESTABLISHED",
+    "reason": "No critical conversion leaks or severe visual flaws found.",
+    "eliminated_at": "2026-11-29T16:58:42.744055+00:00"
   }
 ]
