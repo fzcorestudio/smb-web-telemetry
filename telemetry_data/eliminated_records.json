@@ -4422,5 +4422,93 @@
     "status": "ELIMINATED_ESTABLISHED",
     "reason": "No critical conversion leaks or severe visual flaws found.",
     "eliminated_at": "2026-11-28T11:01:29.067315+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793514902-20",
+    "business_name": "Peak6 Cleaning",
+    "website": "https://peak6cleaning.com",
+    "status": "ELIMINATED_ESTABLISHED",
+    "reason": "No critical conversion leaks or severe visual flaws found.",
+    "eliminated_at": "2026-11-29T07:45:23.849812+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793515007-6",
+    "business_name": "Fresh Coat Painters of South Salt Lake City",
+    "website": "https://freshcoatpainters.com/locations/south-salt-lake-city",
+    "status": "ELIMINATED_ESTABLISHED",
+    "reason": "No critical conversion leaks or severe visual flaws found.",
+    "eliminated_at": "2026-11-29T07:46:14.751436+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793515122-16",
+    "business_name": "All-Weather Exterior Cleaning",
+    "website": "https://www.awexteriorcleaning.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Evaluation Crash: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "eliminated_at": "2026-11-29T07:52:30.071376+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793515189-4",
+    "business_name": "Law Office of Nathalie Gottschalk, PLLC Immigration Law",
+    "website": "http://www.gottschalk.us",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.g",
+    "eliminated_at": "2026-11-29T07:52:53.634916+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793515240-12",
+    "business_name": "001 Translations - Las Vegas Certified Translator",
+    "website": "http://www.las-vegas-certified-translator.com",
+    "status": "ELIMINATED_ESTABLISHED",
+    "reason": "No critical conversion leaks or severe visual flaws found.",
+    "eliminated_at": "2026-11-29T07:53:21.964039+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793515297-3",
+    "business_name": "MAGA TAXES CPA",
+    "website": "https://www.magataxes.cpa",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigatin",
+    "eliminated_at": "2026-11-29T07:53:50.466267+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793558944-2",
+    "business_name": "A1 Garage Door Service",
+    "website": "https://a1garage.com/areas-served/gladstone-mo-garage-door-repair-installation-near-you",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-11-29T07:54:43.855024+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559002-11",
+    "business_name": "Door Adjust KC",
+    "website": "https://dooradjust.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-11-29T07:55:06.729532+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559118-14",
+    "business_name": "PolyJacks Spring Hill",
+    "website": "https://www.polyjacks.com",
+    "status": "ELIMINATED_ESTABLISHED",
+    "reason": "No critical conversion leaks or severe visual flaws found.",
+    "eliminated_at": "2026-11-29T07:56:12.653686+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559180-30",
+    "business_name": "Laurie Bros Concrete",
+    "website": "http://www.lauriebrosconcrete.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-11-29T07:57:17.413450+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793559199-1",
+    "business_name": "Pest Control Indianapolis IN",
+    "website": "https://pestcontrolindianapolisin.site",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://pestcontrol",
+    "eliminated_at": "2026-11-29T07:57:17.604485+00:00"
   }
 ]
