@@ -715,7 +715,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:55.053013+00:00"
+    "bounced_at": "2026-12-01T06:07:32.495848+00:00"
   },
   "FZ-US-1792615202-9": {
     "lead_id": "FZ-US-1792615202-9",
@@ -1015,7 +1015,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:47.222297+00:00"
+    "bounced_at": "2026-12-01T06:07:25.469270+00:00"
   },
   "FZ-US-1792615385-4": {
     "lead_id": "FZ-US-1792615385-4",
@@ -2010,7 +2010,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:46.952230+00:00"
+    "bounced_at": "2026-12-01T06:07:25.189552+00:00"
   },
   "FZ-US-1792616485-10": {
     "lead_id": "FZ-US-1792616485-10",
@@ -2380,7 +2380,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:41.459701+00:00"
+    "bounced_at": "2026-12-01T06:07:19.536776+00:00"
   },
   "FZ-US-1792616603-6": {
     "lead_id": "FZ-US-1792616603-6",
@@ -2474,7 +2474,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:27.156243+00:00"
+    "bounced_at": "2026-12-01T06:06:03.752051+00:00"
   },
   "FZ-US-1792616681-3": {
     "lead_id": "FZ-US-1792616681-3",
@@ -3050,7 +3050,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:27.932087+00:00"
+    "bounced_at": "2026-12-01T06:09:04.906085+00:00"
   },
   "FZ-US-1792618324-3": {
     "lead_id": "FZ-US-1792618324-3",
@@ -4065,7 +4065,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:50.453558+00:00"
+    "bounced_at": "2026-12-01T06:09:29.117676+00:00"
   },
   "FZ-US-1792621200-2": {
     "lead_id": "FZ-US-1792621200-2",
@@ -4737,7 +4737,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:26.889573+00:00"
+    "bounced_at": "2026-12-01T06:06:03.459131+00:00"
   },
   "FZ-US-1792623373-3": {
     "lead_id": "FZ-US-1792623373-3",
@@ -4808,7 +4808,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:27.787787+00:00"
+    "bounced_at": "2026-12-01T06:08:04.991994+00:00"
   },
   "FZ-US-1792623579-7": {
     "lead_id": "FZ-US-1792623579-7",
@@ -4832,7 +4832,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:26.634550+00:00"
+    "bounced_at": "2026-12-01T06:09:03.560891+00:00"
   },
   "FZ-US-1792623680-2": {
     "lead_id": "FZ-US-1792623680-2",
@@ -5479,7 +5479,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:46.685852+00:00"
+    "bounced_at": "2026-12-01T06:07:24.907842+00:00"
   },
   "FZ-US-1792625157-8": {
     "lead_id": "FZ-US-1792625157-8",
@@ -5503,7 +5503,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:41.048940+00:00"
+    "bounced_at": "2026-12-01T06:07:19.094866+00:00"
   },
   "FZ-US-1792625188-3": {
     "lead_id": "FZ-US-1792625188-3",
@@ -5550,7 +5550,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:26.364343+00:00"
+    "bounced_at": "2026-12-01T06:09:03.279221+00:00"
   },
   "FZ-US-1792625308-19": {
     "lead_id": "FZ-US-1792625308-19",
@@ -6703,7 +6703,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:27.517256+00:00"
+    "bounced_at": "2026-12-01T06:08:04.707530+00:00"
   },
   "FZ-US-1792627387-2": {
     "lead_id": "FZ-US-1792627387-2",
@@ -7581,7 +7581,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:28.053338+00:00"
+    "bounced_at": "2026-12-01T06:06:04.670032+00:00"
   },
   "FZ-US-1792627617-6": {
     "lead_id": "FZ-US-1792627617-6",
@@ -7791,7 +7791,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:45.631182+00:00"
+    "bounced_at": "2026-12-01T06:07:23.820431+00:00"
   },
   "FZ-US-1792627691-1": {
     "lead_id": "FZ-US-1792627691-1",
@@ -13557,7 +13557,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:45.357237+00:00"
+    "bounced_at": "2026-12-01T06:07:23.535168+00:00"
   },
   "FZ-US-1792787245-4": {
     "lead_id": "FZ-US-1792787245-4",
@@ -15157,7 +15157,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:54.765124+00:00"
+    "bounced_at": "2026-12-01T06:07:32.231192+00:00"
   },
   "FZ-US-1792815633-6": {
     "lead_id": "FZ-US-1792815633-6",
@@ -15619,7 +15619,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:49.941982+00:00"
+    "bounced_at": "2026-12-01T06:09:28.513586+00:00"
   },
   "FZ-US-1792820218-5": {
     "lead_id": "FZ-US-1792820218-5",
@@ -17443,7 +17443,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:29.156313+00:00"
+    "bounced_at": "2026-12-01T06:06:05.833336+00:00"
   },
   "FZ-US-1792726568-1": {
     "lead_id": "FZ-US-1792726568-1",
@@ -18484,7 +18484,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:14:09.761093+00:00"
+    "bounced_at": "2026-12-01T06:09:49.586288+00:00"
   },
   "FZ-US-1792794467-4": {
     "lead_id": "FZ-US-1792794467-4",
@@ -18738,7 +18738,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:30.185672+00:00"
+    "bounced_at": "2026-12-01T06:08:07.436416+00:00"
   },
   "FZ-US-1792794996-4": {
     "lead_id": "FZ-US-1792794996-4",
@@ -20795,7 +20795,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:23.877228+00:00"
+    "bounced_at": "2026-12-01T06:06:00.356736+00:00"
   },
   "FZ-US-1792822929-9": {
     "lead_id": "FZ-US-1792822929-9",
@@ -22042,7 +22042,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:28.886367+00:00"
+    "bounced_at": "2026-12-01T06:06:05.547856+00:00"
   },
   "FZ-US-1792855104-3": {
     "lead_id": "FZ-US-1792855104-3",
@@ -22504,7 +22504,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:54.476420+00:00"
+    "bounced_at": "2026-12-01T06:07:31.964364+00:00"
   },
   "FZ-US-1792859094-8": {
     "lead_id": "FZ-US-1792859094-8",
@@ -23127,7 +23127,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:50.196252+00:00"
+    "bounced_at": "2026-12-01T06:09:28.815786+00:00"
   },
   "FZ-CA-1792617030-6": {
     "lead_id": "FZ-CA-1792617030-6",
@@ -24003,7 +24003,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:40.757802+00:00"
+    "bounced_at": "2026-12-01T06:07:18.790318+00:00"
   },
   "FZ-CA-1792631077-1": {
     "lead_id": "FZ-CA-1792631077-1",
@@ -26632,7 +26632,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:28.613762+00:00"
+    "bounced_at": "2026-12-01T06:06:05.262473+00:00"
   },
   "FZ-US-1792634387-4": {
     "lead_id": "FZ-US-1792634387-4",
@@ -27415,7 +27415,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:45.078977+00:00"
+    "bounced_at": "2026-12-01T06:07:23.248040+00:00"
   },
   "FZ-US-1792634670-6": {
     "lead_id": "FZ-US-1792634670-6",
@@ -27439,7 +27439,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:39.634640+00:00"
+    "bounced_at": "2026-12-01T06:07:17.610998+00:00"
   },
   "FZ-US-1792634676-8": {
     "lead_id": "FZ-US-1792634676-8",
@@ -28914,7 +28914,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:28.336920+00:00"
+    "bounced_at": "2026-12-01T06:06:04.960891+00:00"
   },
   "FZ-US-1792642159-2": {
     "lead_id": "FZ-US-1792642159-2",
@@ -29398,7 +29398,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:54.185578+00:00"
+    "bounced_at": "2026-12-01T06:07:31.687899+00:00"
   },
   "FZ-US-1792642252-5": {
     "lead_id": "FZ-US-1792642252-5",
@@ -29445,7 +29445,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:45.908316+00:00"
+    "bounced_at": "2026-12-01T06:07:24.106733+00:00"
   },
   "FZ-US-1792642258-9": {
     "lead_id": "FZ-US-1792642258-9",
@@ -29791,7 +29791,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:44.185793+00:00"
+    "bounced_at": "2026-12-01T06:07:22.336550+00:00"
   },
   "FZ-US-1792642402-11": {
     "lead_id": "FZ-US-1792642402-11",
@@ -30368,7 +30368,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:49.489235+00:00"
+    "bounced_at": "2026-12-01T06:07:27.518421+00:00"
   },
   "FZ-US-1792643848-2": {
     "lead_id": "FZ-US-1792643848-2",
@@ -30484,7 +30484,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:27.659003+00:00"
+    "bounced_at": "2026-12-01T06:09:04.620853+00:00"
   },
   "FZ-US-1792643924-1": {
     "lead_id": "FZ-US-1792643924-1",
@@ -31821,7 +31821,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:07.704131+00:00"
+    "bounced_at": "2026-12-01T06:07:44.669922+00:00"
   },
   "FZ-US-1792648374-2": {
     "lead_id": "FZ-US-1792648374-2",
@@ -34250,7 +34250,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:29.662892+00:00"
+    "bounced_at": "2026-12-01T06:08:06.890528+00:00"
   },
   "FZ-CA-1792663418-2": {
     "lead_id": "FZ-CA-1792663418-2",
@@ -35889,7 +35889,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:38.680329+00:00"
+    "bounced_at": "2026-12-01T06:07:16.624285+00:00"
   },
   "FZ-US-1792673138-2": {
     "lead_id": "FZ-US-1792673138-2",
@@ -36558,7 +36558,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:29.381465+00:00"
+    "bounced_at": "2026-12-01T06:08:06.599123+00:00"
   },
   "FZ-US-1792673629-6": {
     "lead_id": "FZ-US-1792673629-6",
@@ -39489,7 +39489,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:49.676715+00:00"
+    "bounced_at": "2026-12-01T06:09:28.210032+00:00"
   },
   "FZ-AU-1792615707-7": {
     "lead_id": "FZ-AU-1792615707-7",
@@ -40640,7 +40640,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:49.413239+00:00"
+    "bounced_at": "2026-12-01T06:09:27.900076+00:00"
   },
   "FZ-AU-1792651066-1": {
     "lead_id": "FZ-AU-1792651066-1",
@@ -45460,7 +45460,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:25.801321+00:00"
+    "bounced_at": "2026-12-01T06:09:02.701314+00:00"
   },
   "FZ-CA-1792884623-10": {
     "lead_id": "FZ-CA-1792884623-10",
@@ -45508,7 +45508,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:27.239719+00:00"
+    "bounced_at": "2026-12-01T06:08:04.420324+00:00"
   },
   "FZ-CA-1792884655-12": {
     "lead_id": "FZ-CA-1792884655-12",
@@ -46042,7 +46042,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:07.433730+00:00"
+    "bounced_at": "2026-12-01T06:07:44.386301+00:00"
   },
   "FZ-US-1792892641-13": {
     "lead_id": "FZ-US-1792892641-13",
@@ -46460,7 +46460,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:40.468570+00:00"
+    "bounced_at": "2026-12-01T06:07:18.483502+00:00"
   },
   "FZ-US-1792892833-11": {
     "lead_id": "FZ-US-1792892833-11",
@@ -47778,7 +47778,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:26.085547+00:00"
+    "bounced_at": "2026-12-01T06:09:02.994847+00:00"
   },
   "FZ-AU-1792885039-2": {
     "lead_id": "FZ-AU-1792885039-2",
@@ -50868,7 +50868,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:51.274022+00:00"
+    "bounced_at": "2026-12-01T06:07:29.097478+00:00"
   },
   "FZ-AU-1792782901-8": {
     "lead_id": "FZ-AU-1792782901-8",
@@ -51425,7 +51425,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:07.158685+00:00"
+    "bounced_at": "2026-12-01T06:07:44.092530+00:00"
   },
   "FZ-US-1792864371-11": {
     "lead_id": "FZ-US-1792864371-11",
@@ -51910,7 +51910,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:26.611579+00:00"
+    "bounced_at": "2026-12-01T06:06:03.175044+00:00"
   },
   "FZ-US-1792876564-8": {
     "lead_id": "FZ-US-1792876564-8",
@@ -52882,7 +52882,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:23.069423+00:00"
+    "bounced_at": "2026-12-01T06:09:00.639569+00:00"
   },
   "FZ-US-1792911854-2": {
     "lead_id": "FZ-US-1792911854-2",
@@ -54154,7 +54154,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:38.348001+00:00"
+    "bounced_at": "2026-12-01T06:07:16.263849+00:00"
   },
   "FZ-US-1792932138-6": {
     "lead_id": "FZ-US-1792932138-6",
@@ -55864,7 +55864,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:25.266812+00:00"
+    "bounced_at": "2026-12-01T06:09:02.148370+00:00"
   },
   "FZ-US-1792966379-4": {
     "lead_id": "FZ-US-1792966379-4",
@@ -56885,7 +56885,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:24.562421+00:00"
+    "bounced_at": "2026-12-01T06:06:01.077046+00:00"
   },
   "FZ-US-1792966939-23": {
     "lead_id": "FZ-US-1792966939-23",
@@ -59398,7 +59398,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:26.470887+00:00"
+    "bounced_at": "2026-12-01T06:08:03.626219+00:00"
   },
   "FZ-US-1793083403-14": {
     "lead_id": "FZ-US-1793083403-14",
@@ -60389,7 +60389,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:26.182216+00:00"
+    "bounced_at": "2026-12-01T06:08:03.326038+00:00"
   },
   "FZ-US-1793083499-4": {
     "lead_id": "FZ-US-1793083499-4",
@@ -61839,7 +61839,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:36.172971+00:00"
+    "bounced_at": "2026-12-01T06:07:14.029331+00:00"
   },
   "FZ-US-1793083320-4": {
     "lead_id": "FZ-US-1793083320-4",
@@ -61909,7 +61909,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:12.684637+00:00"
+    "bounced_at": "2026-12-01T06:05:49.056655+00:00"
   },
   "FZ-US-1793104971-5": {
     "lead_id": "FZ-US-1793104971-5",
@@ -62784,7 +62784,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:30.354692+00:00"
+    "bounced_at": "2026-12-01T06:07:07.939510+00:00"
   },
   "FZ-US-1793151941-2": {
     "lead_id": "FZ-US-1793151941-2",
@@ -63590,7 +63590,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:57.101762+00:00"
+    "bounced_at": "2026-12-01T06:06:34.753485+00:00"
   },
   "FZ-US-1793152724-24": {
     "lead_id": "FZ-US-1793152724-24",
@@ -63775,7 +63775,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:15.112895+00:00"
+    "bounced_at": "2026-12-01T06:07:52.196141+00:00"
   },
   "FZ-AU-1793219817-4": {
     "lead_id": "FZ-AU-1793219817-4",
@@ -64259,7 +64259,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:39.209881+00:00"
+    "bounced_at": "2026-12-01T06:09:16.847392+00:00"
   },
   "FZ-CA-1793013869-6": {
     "lead_id": "FZ-CA-1793013869-6",
@@ -64674,7 +64674,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:30.117100+00:00"
+    "bounced_at": "2026-12-01T06:09:07.351010+00:00"
   },
   "FZ-US-1793052032-10": {
     "lead_id": "FZ-US-1793052032-10",
@@ -65342,7 +65342,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:41.427675+00:00"
+    "bounced_at": "2026-12-01T06:09:19.098912+00:00"
   },
   "FZ-US-1793064301-1": {
     "lead_id": "FZ-US-1793064301-1",
@@ -67068,7 +67068,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:35.983175+00:00"
+    "bounced_at": "2026-12-01T06:06:12.732229+00:00"
   },
   "FZ-US-1793233728-6": {
     "lead_id": "FZ-US-1793233728-6",
@@ -68909,7 +68909,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:30.069005+00:00"
+    "bounced_at": "2026-12-01T06:07:07.638151+00:00"
   },
   "FZ-US-1793255577-7": {
     "lead_id": "FZ-US-1793255577-7",
@@ -69439,7 +69439,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:48.617869+00:00"
+    "bounced_at": "2026-12-01T06:06:25.466010+00:00"
   },
   "FZ-US-1793255811-14": {
     "lead_id": "FZ-US-1793255811-14",
@@ -69670,7 +69670,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:08.059370+00:00"
+    "bounced_at": "2026-12-01T06:06:45.470353+00:00"
   },
   "FZ-US-1793302550-4": {
     "lead_id": "FZ-US-1793302550-4",
@@ -70890,7 +70890,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:20.291616+00:00"
+    "bounced_at": "2026-12-01T06:06:57.638909+00:00"
   },
   "FZ-US-1793317033-4": {
     "lead_id": "FZ-US-1793317033-4",
@@ -71052,7 +71052,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:37.903287+00:00"
+    "bounced_at": "2026-12-01T06:08:15.361584+00:00"
   },
   "FZ-US-1793317210-2": {
     "lead_id": "FZ-US-1793317210-2",
@@ -71076,7 +71076,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:20.054496+00:00"
+    "bounced_at": "2026-12-01T06:07:57.151681+00:00"
   },
   "FZ-US-1793317214-3": {
     "lead_id": "FZ-US-1793317214-3",
@@ -71284,7 +71284,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:23.231951+00:00"
+    "bounced_at": "2026-12-01T06:05:59.694607+00:00"
   },
   "FZ-US-1793317324-7": {
     "lead_id": "FZ-US-1793317324-7",
@@ -73493,7 +73493,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:37.430280+00:00"
+    "bounced_at": "2026-12-01T06:08:14.878377+00:00"
   },
   "FZ-US-1793064686-3": {
     "lead_id": "FZ-US-1793064686-3",
@@ -74115,7 +74115,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:56.877146+00:00"
+    "bounced_at": "2026-12-01T06:09:35.830427+00:00"
   },
   "FZ-US-1793065013-24": {
     "lead_id": "FZ-US-1793065013-24",
@@ -74231,7 +74231,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:14:02.098572+00:00"
+    "bounced_at": "2026-12-01T06:09:41.756737+00:00"
   },
   "FZ-US-1793082636-6": {
     "lead_id": "FZ-US-1793082636-6",
@@ -76601,7 +76601,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:57.101523+00:00"
+    "bounced_at": "2026-12-01T06:07:34.320351+00:00"
   },
   "FZ-US-1793200629-3": {
     "lead_id": "FZ-US-1793200629-3",
@@ -77154,7 +77154,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:42.087440+00:00"
+    "bounced_at": "2026-12-01T06:06:18.877512+00:00"
   },
   "FZ-CA-1793219267-5": {
     "lead_id": "FZ-CA-1793219267-5",
@@ -77661,7 +77661,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:09.490607+00:00"
+    "bounced_at": "2026-12-01T06:07:46.569833+00:00"
   },
   "FZ-US-1793256149-4": {
     "lead_id": "FZ-US-1793256149-4",
@@ -77869,7 +77869,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:24.487354+00:00"
+    "bounced_at": "2026-12-01T06:08:01.605350+00:00"
   },
   "FZ-AU-1793408533-2": {
     "lead_id": "FZ-AU-1793408533-2",
@@ -77985,7 +77985,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:10:16.708942+00:00"
+    "bounced_at": "2026-12-01T06:05:53.125709+00:00"
   },
   "FZ-AU-1793408596-10": {
     "lead_id": "FZ-AU-1793408596-10",
@@ -78078,7 +78078,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:11:01.969840+00:00"
+    "bounced_at": "2026-12-01T06:06:39.571349+00:00"
   },
   "FZ-AU-1793408662-15": {
     "lead_id": "FZ-AU-1793408662-15",
@@ -78113,7 +78113,7 @@
     "domain": "carpetcleaning.com.au",
     "flaw_summary": "Missing Sticky Mobile Bottom Call/Quote Bar (No fixed/sticky call CTA located at the mobile thumb zone (bottom 25px).)",
     "current_step": 2,
-    "status": "WAITING_REPLY",
+    "status": "BOUNCED",
     "step_history": [
       {
         "step": 1,
@@ -78122,9 +78122,10 @@
         "subject": "quick question for Operators re carpetcleaning.com.au"
       }
     ],
-    "next_followup_due": "2026-12-05T05:14:46.853010+00:00",
+    "next_followup_due": null,
     "replied_at": null,
-    "reply_snippet": null
+    "reply_snippet": null,
+    "bounced_at": "2026-12-01T06:06:56.690791+00:00"
   },
   "FZ-AU-1793408690-17": {
     "lead_id": "FZ-AU-1793408690-17",
@@ -78171,7 +78172,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:13.359530+00:00"
+    "bounced_at": "2026-12-01T06:08:50.720307+00:00"
   },
   "FZ-AU-1793408462-5": {
     "lead_id": "FZ-AU-1793408462-5",
@@ -78195,7 +78196,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:08.199919+00:00"
+    "bounced_at": "2026-12-01T06:08:45.345707+00:00"
   },
   "FZ-US-1793330031-3": {
     "lead_id": "FZ-US-1793330031-3",
@@ -78541,7 +78542,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:22.524679+00:00"
+    "bounced_at": "2026-12-01T06:09:00.080512+00:00"
   },
   "FZ-US-1793378294-15": {
     "lead_id": "FZ-US-1793378294-15",
@@ -79186,7 +79187,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:58.214028+00:00"
+    "bounced_at": "2026-12-01T06:08:35.001704+00:00"
   },
   "FZ-CA-1793408182-19": {
     "lead_id": "FZ-CA-1793408182-19",
@@ -79463,7 +79464,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:12:02.159864+00:00"
+    "bounced_at": "2026-12-01T06:07:38.978124+00:00"
   },
   "FZ-CA-1793408220-1": {
     "lead_id": "FZ-CA-1793408220-1",
@@ -82431,7 +82432,7 @@
     "next_followup_due": null,
     "replied_at": null,
     "reply_snippet": null,
-    "bounced_at": "2026-12-01T05:13:40.178208+00:00"
+    "bounced_at": "2026-12-01T06:09:17.835818+00:00"
   },
   "FZ-US-1793482345-4": {
     "lead_id": "FZ-US-1793482345-4",
