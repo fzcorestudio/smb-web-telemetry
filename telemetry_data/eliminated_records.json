@@ -4566,5 +4566,61 @@
     "status": "ELIMINATED_ESTABLISHED",
     "reason": "No critical conversion leaks or severe visual flaws found.",
     "eliminated_at": "2026-11-29T16:58:42.744055+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793572906-6",
+    "business_name": "Sound Air Systems",
+    "website": "https://soundairsystems.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-12-04T13:58:29.158623+00:00"
+  },
+  {
+    "lead_id": "FZ-UK-1793573242-5",
+    "business_name": "Call Lane Aesthetics",
+    "website": "https://www.claesthetics.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.",
+    "eliminated_at": "2026-12-04T14:00:46.263582+00:00"
+  },
+  {
+    "lead_id": "FZ-CA-1793573351-6",
+    "business_name": "KYAL Contracting, LTD",
+    "website": "https://www.kyal.ca",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Evaluation Crash: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "eliminated_at": "2026-12-04T14:01:34.297637+00:00"
+  },
+  {
+    "lead_id": "FZ-CA-1793573375-12",
+    "business_name": "4 LOCAL HOMES",
+    "website": "https://4localhomes.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-12-04T14:02:03.915578+00:00"
+  },
+  {
+    "lead_id": "FZ-AU-1793573700-4",
+    "business_name": "Gutterline Sydney",
+    "website": "http://www.gutterlines.com.au",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Evaluation Crash: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "eliminated_at": "2026-12-04T14:06:13.226234+00:00"
+  },
+  {
+    "lead_id": "FZ-AU-1793573776-9",
+    "business_name": "GoPro Home Improvements & Clearance",
+    "website": "https://www.goprohomeimprovementsandclearance.com.au",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigatin",
+    "eliminated_at": "2026-12-04T14:07:01.748078+00:00"
+  },
+  {
+    "lead_id": "FZ-AU-1793584344-7",
+    "business_name": "Exotic Pools",
+    "website": "https://www.exoticpools.com.au",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Evaluation Crash: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "eliminated_at": "2026-12-04T14:08:37.876399+00:00"
   }
 ]
