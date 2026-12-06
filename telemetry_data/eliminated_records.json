@@ -4622,5 +4622,37 @@
     "status": "ELIMINATED_DEAD_SITE",
     "reason": "Evaluation Crash: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
     "eliminated_at": "2026-12-04T14:08:37.876399+00:00"
+  },
+  {
+    "lead_id": "FZ-AU-1793584741-10",
+    "business_name": "Scaped Outdoor Solutions",
+    "website": "https://www.scapedoutdoors.com.au",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.",
+    "eliminated_at": "2026-12-06T10:40:07.283437+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793584959-3",
+    "business_name": "Offset Solar",
+    "website": "http://www.offsetsolar.io",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 404",
+    "eliminated_at": "2026-12-06T10:42:10.501557+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793648419-6",
+    "business_name": "Great Dane Fence Staining",
+    "website": "https://www.greatdanefencestaining.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 404",
+    "eliminated_at": "2026-12-06T10:46:36.643285+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793648435-7",
+    "business_name": "Compound Security Specialists",
+    "website": "https://www.compoundsecure.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.compoun",
+    "eliminated_at": "2026-12-06T10:46:37.432153+00:00"
   }
 ]
