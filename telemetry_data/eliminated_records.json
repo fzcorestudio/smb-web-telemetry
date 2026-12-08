@@ -4654,5 +4654,45 @@
     "status": "ELIMINATED_DEAD_SITE",
     "reason": "Timeout/Load Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.compoun",
     "eliminated_at": "2026-12-06T10:46:37.432153+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793648587-4",
+    "business_name": "MoCo Paint and Remodeling",
+    "website": "https://www.mocopaintandremodeling.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-12-08T10:30:21.268447+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793648688-4",
+    "business_name": "Design At Work",
+    "website": "https://designatwork.com",
+    "status": "ELIMINATED_ESTABLISHED",
+    "reason": "Modern tech stack, clean responsive layout, 2025+ copyright, and sticky mobile conversion bar.",
+    "eliminated_at": "2026-12-08T10:31:23.168695+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793649078-8",
+    "business_name": "Jeff Stern CPA, PA",
+    "website": "http://www.jsterncpa.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigatin",
+    "eliminated_at": "2026-12-08T10:34:56.749732+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793649227-8",
+    "business_name": "Florida Garage Door Repair & Installation Pros LLC",
+    "website": "https://www.coopergarageservices.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Evaluation Crash: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
+    "eliminated_at": "2026-12-08T10:36:18.791270+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793670567-5",
+    "business_name": "Standard Brick Pavers",
+    "website": "https://www.standardbrickpavers.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Evaluation Crash: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "eliminated_at": "2026-12-08T10:37:20.527120+00:00"
   }
 ]
