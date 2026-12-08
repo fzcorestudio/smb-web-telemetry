@@ -49754,5 +49754,71 @@
     "angle": "1-Tap Call & Sticky Bottom Bar",
     "state": "QLD",
     "domain": "mqc.com.au"
+  },
+  "FZ-AU-1793584455-18": {
+    "sent_at": "2026-12-08T03:54:00.701513+00:00",
+    "recipient_email": "info@melbourneplungepools.com.au",
+    "recipient_name": "Jason Daniltchenko",
+    "sender_email": "elena@mail.fzcorestudio.com",
+    "business_name": "Melbourne Plunge Pools",
+    "subject": "quick question for Jason Daniltchenko re melbourneplungepools.com.au",
+    "angle": "1-Tap Call & Sticky Bottom Bar",
+    "state": "VIC",
+    "domain": "melbourneplungepools.com.au"
+  },
+  "FZ-AU-1793584641-1": {
+    "sent_at": "2026-12-08T03:54:04.802593+00:00",
+    "recipient_email": "brendan@cascadegardendesign.com.au",
+    "recipient_name": "Brendan",
+    "sender_email": "adrian@mail.fzcorestudio.com",
+    "business_name": "Cascade Garden Design",
+    "subject": "quick question for Brendan re cascadegardendesign.com.au",
+    "angle": "1-Tap Call & Sticky Bottom Bar",
+    "state": "QLD",
+    "domain": "cascadegardendesign.com.au"
+  },
+  "FZ-AU-1793584644-2": {
+    "sent_at": "2026-12-08T03:54:08.453382+00:00",
+    "recipient_email": "info@ablelandscapes.com.au",
+    "recipient_name": "Operated Retaining",
+    "sender_email": "julian@mail.fzcorestudio.com",
+    "business_name": "Able Landscapes - Retaining Walls & Fencing",
+    "subject": "quick question for Operated Retaining re ablelandscapes.com.au",
+    "angle": "60-Second Instant Quote Estimator",
+    "state": "QLD",
+    "domain": "ablelandscapes.com.au"
+  },
+  "FZ-AU-1793584661-3": {
+    "sent_at": "2026-12-08T03:54:11.899766+00:00",
+    "recipient_email": "admin@stonebarkgroup.com.au",
+    "recipient_name": "StoneBark Group",
+    "sender_email": "lucas@team.fzcorestudio.com",
+    "business_name": "StoneBark Group",
+    "subject": "quick question re stonebarkgroup.com.au",
+    "angle": "60-Second Instant Quote Estimator",
+    "state": "QLD",
+    "domain": "stonebarkgroup.com.au"
+  },
+  "FZ-AU-1793584669-4": {
+    "sent_at": "2026-12-08T03:54:16.038953+00:00",
+    "recipient_email": "rick@pavescapes.com.au",
+    "recipient_name": "Operator Over",
+    "sender_email": "clara@team.fzcorestudio.com",
+    "business_name": "Pavescape Landscapes",
+    "subject": "pavescapes.com.au quick estimate calculator",
+    "angle": "60-Second Instant Quote Estimator",
+    "state": "QLD",
+    "domain": "pavescapes.com.au"
+  },
+  "FZ-AU-1793584700-5": {
+    "sent_at": "2026-12-08T03:54:19.881322+00:00",
+    "recipient_email": "info@orterra.com.au",
+    "recipient_name": "Business Owner",
+    "sender_email": "liam@team.fzcorestudio.com",
+    "business_name": "Orterra - Landscape Architects",
+    "subject": "orterra.com.au mobile call button",
+    "angle": "1-Tap Call & Sticky Bottom Bar",
+    "state": "QLD",
+    "domain": "orterra.com.au"
   }
 }
