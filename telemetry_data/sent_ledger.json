@@ -49820,5 +49820,71 @@
     "angle": "1-Tap Call & Sticky Bottom Bar",
     "state": "QLD",
     "domain": "orterra.com.au"
+  },
+  "FZ-UK-1793573110-1": {
+    "sent_at": "2026-12-11T08:44:47.231190+00:00",
+    "recipient_email": "info@londonautodesign.co.uk",
+    "recipient_name": "London Window Tinting",
+    "sender_email": "faiz@mail.fzcorestudio.com",
+    "business_name": "London Window Tinting",
+    "subject": "londonautodesign.co.uk quick estimate calculator",
+    "angle": "60-Second Instant Quote Estimator",
+    "state": "Greater London",
+    "domain": "londonautodesign.co.uk"
+  },
+  "FZ-UK-1793573121-2": {
+    "sent_at": "2026-12-11T08:44:51.251012+00:00",
+    "recipient_email": "info@prestigeppf.co.uk",
+    "recipient_name": "Business Owner",
+    "sender_email": "marcus@mail.fzcorestudio.com",
+    "business_name": "Prestige PPF - Marylebone",
+    "subject": "prestigeppf.co.uk mobile layout issue",
+    "angle": "Mobile Viewport Un-Breaking",
+    "state": "Greater London",
+    "domain": "prestigeppf.co.uk"
+  },
+  "FZ-UK-1793573191-2": {
+    "sent_at": "2026-12-11T08:44:55.363937+00:00",
+    "recipient_email": "info@imsplasticsurgery.co.uk",
+    "recipient_name": "Business Owner",
+    "sender_email": "elena@mail.fzcorestudio.com",
+    "business_name": "Mr Ian M Smith Plastic Surgery Ltd",
+    "subject": "imsplasticsurgery.co.uk quick estimate calculator",
+    "angle": "60-Second Instant Quote Estimator",
+    "state": "West Yorkshire",
+    "domain": "imsplasticsurgery.co.uk"
+  },
+  "FZ-UK-1793573227-3": {
+    "sent_at": "2026-12-11T08:44:59.050156+00:00",
+    "recipient_email": "info@amaestheticsurgery.uk",
+    "recipient_name": "AM Aesthetic Surgery",
+    "sender_email": "adrian@mail.fzcorestudio.com",
+    "business_name": "AM Aesthetic Surgery",
+    "subject": "quick question re amaestheticsurgery.uk",
+    "angle": "1-Tap Call & Sticky Bottom Bar",
+    "state": "West Yorkshire",
+    "domain": "amaestheticsurgery.uk"
+  },
+  "FZ-UK-1793573234-4": {
+    "sent_at": "2026-12-11T08:45:03.321666+00:00",
+    "recipient_email": "info@pallmallmedical.co.uk",
+    "recipient_name": "Doctors",
+    "sender_email": "julian@mail.fzcorestudio.com",
+    "business_name": "Pall Mall Medical Leeds",
+    "subject": "pallmallmedical.co.uk quick estimate calculator",
+    "angle": "60-Second Instant Quote Estimator",
+    "state": "West Yorkshire",
+    "domain": "pallmallmedical.co.uk"
+  },
+  "FZ-UK-1793573258-6": {
+    "sent_at": "2026-12-11T08:45:07.532329+00:00",
+    "recipient_email": "info@renude-clinic.co.uk",
+    "recipient_name": "Renude Clinic",
+    "sender_email": "lucas@team.fzcorestudio.com",
+    "business_name": "Renude Clinic",
+    "subject": "renude-clinic.co.uk mobile call button",
+    "angle": "1-Tap Call & Sticky Bottom Bar",
+    "state": "West Yorkshire",
+    "domain": "renude-clinic.co.uk"
   }
 }
