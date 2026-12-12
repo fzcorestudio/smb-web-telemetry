@@ -4694,5 +4694,77 @@
     "status": "ELIMINATED_DEAD_SITE",
     "reason": "Evaluation Crash: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
     "eliminated_at": "2026-12-08T10:37:20.527120+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793670777-1",
+    "business_name": "Roofing Clearwater Masters",
+    "website": "https://roofingclearwatermasters.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 525",
+    "eliminated_at": "2026-12-12T10:45:44.278569+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793671003-14",
+    "business_name": "All Asphalt Services Inc.",
+    "website": "https://www.allasphaltservices.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.alla",
+    "eliminated_at": "2026-12-12T10:48:11.689172+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793671129-7",
+    "business_name": "PureRestore Water Damage Repair Orlando",
+    "website": "https://purerestore.pro",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 503",
+    "eliminated_at": "2026-12-12T10:48:46.686697+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793671130-8",
+    "business_name": "Rooftek",
+    "website": "https://rooftek.com/location-home/florida/maitland-fl",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-12-12T10:48:46.862427+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793671146-2",
+    "business_name": "Island Glass",
+    "website": "https://islandglassandmirror.com",
+    "status": "ELIMINATED_ESTABLISHED",
+    "reason": "Modern tech stack, clean responsive layout, 2025+ copyright, and sticky mobile conversion bar.",
+    "eliminated_at": "2026-12-12T10:48:50.032718+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793671506-14",
+    "business_name": "All Security Lock and Key",
+    "website": "http://allsecuritylockandkey.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "HTTP Error 403",
+    "eliminated_at": "2026-12-12T10:52:01.849991+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793671510-16",
+    "business_name": "Accuracy Locksmith LLC",
+    "website": "http://accuracylocksmith.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigatin",
+    "eliminated_at": "2026-12-12T10:52:17.663245+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793744685-5",
+    "business_name": "Logan’s Air Duct Cleaning",
+    "website": "https://logansairductcleaning.live",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Timeout/Load Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://logansairdu",
+    "eliminated_at": "2026-12-12T10:52:42.609390+00:00"
+  },
+  {
+    "lead_id": "FZ-US-1793744718-10",
+    "business_name": "Flex Duct Cleaning",
+    "website": "https://flexductcleaning.com",
+    "status": "ELIMINATED_DEAD_SITE",
+    "reason": "Evaluation Crash: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
+    "eliminated_at": "2026-12-12T10:53:05.293465+00:00"
   }
 ]
